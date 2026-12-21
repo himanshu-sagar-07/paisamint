@@ -1,0 +1,128 @@
+*{
+    margin: 0;
+
+}
+body{
+    background-color: black;
+}
+.cals{
+    color: #F7FAF9;
+    font-weight: 900;
+    font-size: 45px;
+    margin-top: 15px;
+    margin-left: 20px;
+    padding-left: 20px;
+    padding-top: 20px;
+}
+p{
+    margin-top: 30px;
+    margin-left: 25px;
+    font-size: 15px;
+    font-weight: 300;
+    padding-left: 20px;
+
+}
+button{
+    background-color: #1F7A5A;
+    border-radius: 0.8em;
+    width: 400px;
+    height: 50px;
+    font-weight: 600;
+    color: #F7FAF9;
+    margin-top: 30px;
+    margin-left: 45px;
+    border: 2px solid #3EB489;
+    
+}
+#navbar{
+    border: 2px solid #3EB489;
+    background-color:#1F7A5A;
+    height:70px;
+    
+    
+}
+#logo{
+margin-left: auto;
+margin-top: 10px;
+display: inline-block;
+top: 3px;
+left:4px;
+margin-right: 700px;
+font-family:Courier New, Courier, monospace;
+font-size: 40px;
+color: #3EB489;
+font-weight: 800;
+
+
+
+}
+#nav{
+    list-style: none;
+}
+.nav_bar{
+    display: inline-block;
+    margin-left: 50px;
+    margin-top: 20px;
+    font-size: 20px;
+    color:#3EB489;
+    font-weight:700;
+}
+#plan_your_money{
+    width: 1464px;
+    height: 220px;
+    background-color: #5E5E5E;
+    margin-top: 10px;
+    margin-left: 5px;
+    border-radius: 1em;
+}
+#last{
+    width: 1440px;
+    height: 220px;
+    background-color:black;
+    margin-top: 10px;
+    margin-left: 30px;
+    border-radius: 1em;
+    border-color: #F7FAF9;
+    display:flex;
+    flex-direction: row;
+    justify-content: flex-start;
+}
+.final{
+    width: 400px;
+    color: #F7FAF9;
+    background-color:#5E5E5E;
+    margin-top: 20px;
+    margin-left: 20px;
+    font-weight: 900;
+    font-size: 45px;
+    padding-left: 50px;
+    padding-top: 20px;
+    border-radius: 0.8em;
+}
+
+
+#copyright{
+    color: #F7FAF9;
+    border: 2px solid #F7FAF9;
+    background-color: #5E5E5E;
+    height:50px;
+    margin-top: 50px;
+    position: relative;
+    bottom: 0px;
+    text-align: center;
+    padding-top: 30px;
+    font-size: 150%;
+    
+}
+.link{
+    font-weight: 300;
+    font-size: 20px;
+    margin:10px;
+    padding: 10px;
+    margin-left: 0;
+    padding-left: 0;
+}
+a{
+    text-decoration: none;
+    color: #F7FAF9;
+}
