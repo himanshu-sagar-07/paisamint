@@ -1,6 +1,6 @@
 *{
     margin: 0;
-
+    box-sizing: border-box;
 }
 body{
     background-color: black;
@@ -25,7 +25,7 @@ p{
 button{
     background-color: #1F7A5A;
     border-radius: 0.8em;
-    width: 400px;
+    width:100%;
     height: 50px;
     font-weight: 600;
     color: #F7FAF9;
@@ -47,7 +47,7 @@ margin-top: 10px;
 display: inline-block;
 top: 3px;
 left:4px;
-margin-right: 700px;
+margin-right: 100%;
 font-family:Courier New, Courier, monospace;
 font-size: 40px;
 color: #3EB489;
@@ -68,7 +68,7 @@ font-weight: 800;
     font-weight:700;
 }
 #plan_your_money{
-    width: 1464px;
+    width: 100%;
     height: 220px;
     background-color: #5E5E5E;
     margin-top: 10px;
@@ -76,7 +76,7 @@ font-weight: 800;
     border-radius: 1em;
 }
 #last{
-    width: 1440px;
+    width: 100%;
     height: 220px;
     background-color:black;
     margin-top: 10px;
@@ -88,7 +88,7 @@ font-weight: 800;
     justify-content: flex-start;
 }
 .final{
-    width: 400px;
+    width: 100%;
     color: #F7FAF9;
     background-color:#5E5E5E;
     margin-top: 20px;
