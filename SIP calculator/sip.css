@@ -91,6 +91,7 @@ font-size: 6vh;
     justify-content: space-around;
     height: 60vh;
     
+    
 }
 #input_data{
     border:2px solid white;
@@ -143,3 +144,4 @@ footer{
     flex-direction: column;
     border-radius: 1rem;
 }
+
