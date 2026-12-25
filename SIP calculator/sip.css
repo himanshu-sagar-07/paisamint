@@ -1,20 +1,21 @@
-*{
+* {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
     color: white;
 }
 
-body,html{
+body,
+html {
     background-color: black;
-      height: 100%;
-        width:100%;
-    
+    height: 100%;
+    width: 100%;
+
 }
 
 /* Creating Navbar */
 
-nav{
+nav {
     background-color: #1F7A5A;
     border: 4px solid #3EB489;
     display: flex;
@@ -24,124 +25,264 @@ nav{
     top: 0;
 }
 
-#logo{
+#logo {
     font-size: 35px;
     font-weight: 900;
     margin: 5px;
-    padding-left:6px;
+    padding-left: 6px;
     color: #3EB489;
 }
 
-nav #options{
+nav #options {
     display: flex;
     align-items: center;
-    gap:2vh;
+    gap: 2vh;
     margin: 5px;
     padding: 2px;
     padding-right: 1px;
-       /* Allows boxes to shrink to fit (default) */
-    min-width: 0;      /* Lets boxes shrink smaller than their content (e.g., long text/images) */
-    overflow-wrap: break-word;  /* Optional: clips content if it overflows the shrunken box */
+    /* Allows boxes to shrink to fit (default) */
+    min-width: 0;
+    /* Lets boxes shrink smaller than their content (e.g., long text/images) */
+    overflow-wrap: break-word;
+    /* Optional: clips content if it overflows the shrunken box */
 }
-nav #options .nav_option{
-    flex-shrink: 1;    /* Allows boxes to shrink to fit (default) */
+
+nav #options .nav_option {
+    flex-shrink: 1;
+    /* Allows boxes to shrink to fit (default) */
     padding: 2px 6px;
     margin: 0 2px;
 
 }
 
-nav #options .nav_option a{
+nav #options .nav_option a {
     color: #3EB489;
     list-style: none;
     text-decoration: none;
     font-size: 150%;
     font-weight: 700;
-    
+
 }
+
 .nav3 {
     display: none;
     color: white;
     justify-content: center;
     align-items: center;
-    font-size:25px;
+    font-size: 25px;
     margin-right: 10px;
     padding: 2px;
-    
+
 }
 
 @media (max-width:600px) {
-    nav #options{
+    nav #options {
         display: none;
     }
- .nav3{
-        display:flex;
-        
+
+    .nav3 {
+        display: block;
+
     }
 }
 
 /* Creating dashboard */
-.calculator{
-margin: 2vh;
-font-size: 6vh;
+.calculator {
+    margin: 2vh;
+    font-size: 6vh;
 
 }
-#cal_box{
+
+#cal_box {
     background-color: black;
     display: flex;
-    justify-content: space-around;
-    height: 60vh;
-    
-    
-}
-#input_data{
-    border:2px solid white;
-    width: 40%;
-    display: flex;
-    height: 100%;
-    flex-direction: column;
-    align-content: center;
-    border-radius: 2em;
-    background-color: #5E5E5E;
+    justify-content: space-between;
+    flex-wrap: nowrap;
+    align-items: stretch;
+    margin: 1% 2%;
+    gap: 4px;
 }
 
-#result{
-    background-color: #5E5E5E;
-    border-radius: 2em;
-    border:2px solid white;
-    width: 40%;
-}
-
-.value{
-    margin: 2%;
-    width: 85%;
-    border-radius: 0.4em;
-    height: 10%;
-    margin-top: 0.8%;
-    padding-left: 2%;
-    color: black;
-}
-.requirment{
-margin: 2%;
-font-size: 25px;
-}
-button{
-    border-radius: 1rem;
-    border:2px solid #3EB489;
-    background-color: #1F7A5A;
-    color: #3EB489;
-    width:85%;
-     margin: 2%;
-     margin-top: 4%;
-     height: 12%;
-}
-footer{
-    bottom: 0%;
-}
-#about_sip_box{
+#cal_box #input_data {
+    width: 50%;
     background-color: #5E5E5E;
     border: 2px solid white;
     display: flex;
     flex-direction: column;
-    border-radius: 1rem;
+    align-content: center;
+    border-radius: 2rem;
+    
+    
 }
 
+#cal_box #input_data .value {
+    margin: 3%;
+    border-radius: 0.4em;
+    height: 3.5vw;
+    margin: 1.2%;
+    padding-left: 1%;
+    color: black;
+}
+
+#cal_box #input_data .requirment {
+    margin: 2%;
+    font-size: 25px;
+}
+
+button {
+    border-radius: 1rem;
+    border: 2px solid #3EB489;
+    background-color: #1F7A5A;
+    color: #3EB489;
+
+    height: 5vw;
+    margin: 2%;
+}
+
+
+#cal_box #result {
+    width: 50%;
+    background-color: #5E5E5E;
+    border: 2px solid white;
+    display: flex;
+    flex-direction: column;
+    align-content: center;
+    border-radius: 2rem;
+   
+}
+
+#result h3 {
+    color: white;
+    font-weight: 700;
+    margin: 2%;
+    font-size: 25px;
+}
+
+#result div { 
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+#result .result_value h4 {
+    width: 50%;
+    display: inline;
+    margin: 2%;
+    font-size: 25px;
+    text-align: end;
+    padding-right:5%;
+}
+
+#result .result_value {
+    width: 100%;
+    margin: 2%;
+    font-size: 25px;
+}
+#result .result_value div {
+    width: 80%;
+}
+
+
+
+/* ----------footer------------ */
+
+footer {
+    position:fixed;
+    bottom: 0%;
+    width: 100%;
+    height: 11%;
+    background-color: #5E5E5E;
+    border: 2px solid white;
+    border-radius: 1rem;
+}
+a{
+    text-decoration: none;
+
+}
+
+#about_sip_box {
+    display: flex;
+    flex-direction: column;
+}
+#about_sip_box .about_1{
+    font-size: 3rem;
+    text-decoration: none;
+    list-style: none;
+    margin: 2px;
+    padding: 2px;
+}
+#about_sip_box .about_2{
+    margin: 2px;
+    padding: 2px;
+    text-decoration: none;
+    list-style: none;
+
+}
+
+
+
+/* Responsive */
+
+@media (max-width:600px) {
+    
+    #cal_box {
+        display: flex;
+        flex-direction: column;
+        flex-wrap: wrap;
+
+    }
+    #cal_box #input_data {
+    width: 100%;
+    background-color: #5E5E5E;
+    border: 2px solid white;
+    display: flex;
+    flex-direction: column;
+    align-content: center;
+    border-radius: 2rem;
+}
+#cal_box #result {
+    width: 100%;
+    background-color: #5E5E5E;
+    border: 2px solid white;
+    display: flex;
+    flex-direction: column;
+    align-content: center;
+    border-radius: 2rem;
+    height: 100%;
+}
+#cal_box #input_data {
+    width: 100%;
+    background-color: #5E5E5E;
+    border: 2px solid white;
+    display: flex;
+    flex-direction: column;
+    align-content: center;
+    border-radius: 2rem;
+    
+}
+
+#cal_box #input_data .value {
+    margin: 3%;
+    border-radius: 0.4em;
+    height: 7vw;
+    margin: 1%;
+    padding-left: 1%;
+    color: black;
+}
+
+#cal_box #input_data .requirment {
+    margin: 1.5%;
+    font-size: 25px;
+}
+
+button {
+    border-radius: 1rem;
+    border: 2px solid #3EB489;
+    background-color: #1F7A5A;
+    color: #3EB489;
+
+    height: 7vw;
+    margin: 2%;
+}
+
+}

@@ -1,58 +1,79 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>SIP Page</title>
     <link rel="stylesheet" href="sip.css">
+    <link
+  href="https://cdn.jsdelivr.net/npm/remixicon@4.9.0/fonts/remixicon.css"
+  rel="stylesheet"
+/>
+<script src="sip.js" defer></script>
 </head>
+
 <body>
     <header>
         <nav>
-        <div class="nav1">
-            <h1 id="logo">PaisaMint</h1>
-        </div>
-        <div id="options">
-            <h4 class="nav_option"><a href="C:\Users\HIMANSHU\Desktop\New project\code file\Home\home.html">Home</a></h4>
-            <h4 class="nav_option"><a href="C:\Users\HIMANSHU\Desktop\New project\code file\SIP calculator\sip.html">Calculator</a></h4>
-            <h4 class="nav_option"><a href="C:\Users\HIMANSHU\Desktop\New project\code file\about\about.html">About</a></h4>
-            <h4 class="nav_option"><a href="#">Contact</a></h4>
-        </div>
-        <!-- <div class="nav2"></div> -->
-        <div class="nav3">
-            <h4><i class="ri-menu-line"></i></h4>
+            <div class="nav1">
+                <h1 id="logo">PaisaMint</h1>
+            </div>
+            <div id="options">
+                <h4 class="nav_option"><a href="../Home/home.html">Home</a></h4>
+                <h4 class="nav_option"><a href="../SIP calculator/sip.html">Calculator</a></h4>
+                <h4 class="nav_option"><a href="../about/about.html">About</a></h4>
+                <h4 class="nav_option"><a href="../contact/contact.html">Contact</a></h4>
+            </div>
+            <!-- <div class="nav2"></div> -->
+            <div class="nav3">
+                <h4><i class="ri-menu-line"></i></h4>
+            </div>
+
+        </nav>
+    </header>
+    <main>
+    <div class="calculator">SIP Calculator</div>
+    <div id="cal_box">
+        <div id="input_data">
+            <div class="requirment">Monthly Investment</div>
+            <input class="value" type="number" id="monthly-amount" placeholder="Enter the interset amount">
+            <div class="requirment">Estimated Return (%)</div>
+            <input class="value" type="number" id="return-rate" placeholder="Enter the return rate">
+            <div class="requirment">Time period (years) </div>
+            <input class="value" type="number" id="years" placeholder="Enter the time period">
+            <p id="error-msg"></p>
+            <button id="calc-btn" type="button">Calculate</button>
         </div>
 
-    </nav>
-</header>
-<div class="calculator">SIP Calculator</div>
-<div id="cal_box" >
-    <div id="input_data">
-        <div class="requirment">Monthly Investment</div>
-        <input class="value" type="text" placeholder="Enter the interset amount">
-        <div class="requirment">Expected Return (%)</div>
-        <input class="value" type="text" placeholder="Enter the return rate">
-        <div class="requirment">Time period (years) </div>
-        <input class="value" type="text" placeholder="Enter the time period">
-        <button>Calculate</button>
+        <div id="result">
+            <h3>Result</h3>
+            <div class="result_value">
+                <div>Invested Amount</div>
+                <h4 id="invested-out">₹_ _ _</h4>
+            </div>
+            <div class="result_value">
+                <div >Estimated Return</div>
+                <h4 id="gain-out">₹_ _ _</h4>
+            </div>
+            <div class="result_value">
+                <div>Total Value </div>
+                <h4 id="total-out">₹_ _ _</h4>
+            </div>
+            
+
+        </div>
+
     </div>
+    </main>
 
-    <div id="result">
-        <div>Monthly Investment</div>
-        <input class="value" type="text" placeholder="Enter the interset amount">
-        <div>Expected Return</div>
-        <input class="value" type="text" placeholder="Enter the return rate">
-        <div>Time period (years) </div>
-        <input class="value" type="text" placeholder="Enter the time period">
-    </div>
-    
-</div>
-
-<footer><a href="#">
-    <div id="about_sip_box">
-        <div class="calculator"> What is SIP </div>
-        <div class="requirment">Short explation of SIP and formula</div>
-    </div></a>
-</footer>
+    <footer><a href="#">
+            <div id="about_sip_box">
+                <div class="about_1"> What is SIP </div>
+                <div class="about_2">Short explation of SIP and formula</div>
+            </div>
+        </a>
+    </footer>
 </body>
+
 </html>
